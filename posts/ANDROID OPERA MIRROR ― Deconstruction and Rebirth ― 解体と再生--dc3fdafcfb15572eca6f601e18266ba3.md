@@ -2,9 +2,9 @@
 ## tag
 [client work]
 [2025]
-[engineering]
 [AI art]
 [performance]
+[engineering]
 ![](../assets/efaa87d65095beabfdd56f252a676bf475a771a634379b8bd7f8b701283e2a5b.webp)
 - Photo by Kenshu Shintsubo（写真：新津保建秀）©︎ATAK
 
