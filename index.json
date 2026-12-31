@@ -2,6 +2,24 @@
   "version": 1,
   "articles": [
     {
+      "id": "479c9ff5720d49a7f282360b88a485f9",
+      "title": "肉の上を粘菌は通った",
+      "tags": [
+        "client work",
+        "2026",
+        "sound art"
+      ],
+      "excerpt": "肉の上を粘菌は通った tag [client work] [2026] [sound art] ![](assets/scrapbox-a5b8326fcc2d7d3e274505efe0a13ec1.webp) ![](assets/scrapbox-a3fc2a02b69fb099d2d83436f936d811.",
+      "updatedAt": 1798753237649,
+      "markdownPath": "posts/肉の上を粘菌は通った--479c9ff5720d49a7f282360b88a485f9.md",
+      "assets": [
+        "assets/0449800fb973c4664aea44bdbd1848c694cf32b1c64b9ec0641ed0819684de7b.webp",
+        "assets/2bcc86f8240f7b02a0a79e5a476bec7fcec360852b6542ae1e515572a4e14333.webp"
+      ],
+      "contentHash": "c7e63622ca6c92d6ec807db88690c6371997850617bc5f3c148b2c84789806e0",
+      "revision": "f61cc8b1-5e49-481e-abfa-a14220eb4451"
+    },
+    {
       "id": "6254e06e89918fe5fdae61282fe5229a",
       "title": "Sight / Insight",
       "tags": [
@@ -253,23 +271,6 @@
       ],
       "contentHash": "7311d99535cfa8799ec464f68d147d2029caf7130b061ed488bd1d54c7c0cd84",
       "revision": "23712569-4f66-486d-a24e-5334d924dfb5"
-    },
-    {
-      "id": "479c9ff5720d49a7f282360b88a485f9",
-      "title": "肉の上を粘菌は通った",
-      "tags": [
-        "client work",
-        "2026"
-      ],
-      "excerpt": "肉の上を粘菌は通った tag [client work] [2026]  ![](assets/scrapbox-a5b8326fcc2d7d3e274505efe0a13ec1.webp) ![](assets/scrapbox-a3fc2a02b69fb099d2d83436f936d811.webp) - Des",
-      "updatedAt": 1777728807000,
-      "markdownPath": "posts/肉の上を粘菌は通った--479c9ff5720d49a7f282360b88a485f9.md",
-      "assets": [
-        "assets/0449800fb973c4664aea44bdbd1848c694cf32b1c64b9ec0641ed0819684de7b.webp",
-        "assets/2bcc86f8240f7b02a0a79e5a476bec7fcec360852b6542ae1e515572a4e14333.webp"
-      ],
-      "contentHash": "92bc5086d7ed993b5116e623574f87286cefec19d2aaaceb78567b2215640091",
-      "revision": "f61cc8b1-5e49-481e-abfa-a14220eb4451"
     },
     {
       "id": "0dada83e138756c0c59876b59a0b2010",
