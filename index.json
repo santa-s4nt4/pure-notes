@@ -2,6 +2,19 @@
   "version": 1,
   "articles": [
     {
+      "id": "38df613de2cf6793f8d76c7b5ee75a68",
+      "title": "yt-dlpでよく使うコマンド",
+      "tags": [
+        "technique"
+      ],
+      "excerpt": "yt-dlpでよく使うコマンド tag [technique]  youtube動画を秒数指定でダウンロードする方法   ```zsh   yt-dlp -f \"bv*[ext=mp4]+ba[ext=m4a]/b[ext=mp4]/best\" --download-sections \"*2:31:04-2:31:41",
+      "updatedAt": 1798753974284,
+      "markdownPath": "posts/yt-dlpでよく使うコマンド--38df613de2cf6793f8d76c7b5ee75a68.md",
+      "assets": [],
+      "contentHash": "b0bf2963ecee215500a60d97cc8d40c4251f851655a4e22eef7d650b8e06d8dc",
+      "revision": "0818f7e4-9c41-44d5-8c75-158d4b3a37a2"
+    },
+    {
       "id": "fee50115619dc575bfb2bec552266f77",
       "title": "pmsetを使ってMacで自動起動/シャットダウンを行う",
       "tags": [
@@ -302,19 +315,6 @@
       ],
       "contentHash": "7d06162de61c2536c190d878ae477f41cbb74293ce0ced63996cef4592d637aa",
       "revision": "94afa8b3-4a8c-4351-9c60-eebe31dff489"
-    },
-    {
-      "id": "38df613de2cf6793f8d76c7b5ee75a68",
-      "title": "yt-dlpでよく使うコマンド",
-      "tags": [
-        "technique"
-      ],
-      "excerpt": "yt-dlpでよく使うコマンド tag [technique]  youtube動画を秒数指定でダウンロードする方法 - zsh    ```   yt-dlp -f \"bv*[ext=mp4]+ba[ext=m4a]/b[ext=mp4]/best\" --download-sections \"*2:31:04-2:3",
-      "updatedAt": 1798660825000,
-      "markdownPath": "posts/yt-dlpでよく使うコマンド--38df613de2cf6793f8d76c7b5ee75a68.md",
-      "assets": [],
-      "contentHash": "4d28bc58586b47271b15fb2fa131ae2e02fd9b4ba5080b244146a57e94997fc1",
-      "revision": "0818f7e4-9c41-44d5-8c75-158d4b3a37a2"
     },
     {
       "id": "3c0815916cd41e080986ba5b441b31fb",
