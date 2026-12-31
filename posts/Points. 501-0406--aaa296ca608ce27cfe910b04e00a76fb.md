@@ -5,6 +5,7 @@
 [kinetic art]
 ![](../assets/2423f087a9f817c1335e53d6248ef239cf3d9649d14f8ae21ff764d9f6a967c9.webp)
 ![](../assets/c006120c35ac6f91913a700bac53ebee2c2ccf5edd5f035eba78ea2025a8adc4.webp)
+
 ![](../assets/0e7a7cb19795d7ec32f7e4ca6243472a08e1604e162e1676e3c2ceb59c33e3c0.webp)
 
 《Points. 501-0406》は、夜の路上における光の知覚体験を捨象し、再構築したものである。装置が映す明滅する光を鑑賞者が見つめるとき、人間の認知は限られた視覚情報を補完し、点在する光から一つの〈アニメーション〉が立ち上がる。
