@@ -4,6 +4,7 @@
 [2026]
 [kinetic art]
 ![](../assets/2423f087a9f817c1335e53d6248ef239cf3d9649d14f8ae21ff764d9f6a967c9.webp)
+![](../assets/c5b3ba3992dfd9ad79c9861ecaa9f646a833ca36521e8b77c3b162aea4b9000d.webp)
 
 ![](../assets/c006120c35ac6f91913a700bac53ebee2c2ccf5edd5f035eba78ea2025a8adc4.webp)
 ![](../assets/97dcb6d3490c778ef6d56fa7d90d7f074f60f4054742d705e79989554cc8a8ad.webp)
