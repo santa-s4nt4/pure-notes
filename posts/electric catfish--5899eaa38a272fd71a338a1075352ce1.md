@@ -11,9 +11,8 @@ Santa Naruse と[braven](https://braveeeeen.com/)による電磁波ノイズの�
 [https://www.youtube.com/watch?v=-oitKDAsfdc](https://www.youtube.com/watch?v=-oitKDAsfdc)
 - NxPC.Live Vol.68 SPACEDEBRIS @Circus Tokyo
 
-## NxPC.Live vol.66 キョクメン
 [https://www.youtube.com/watch?v=WmLw4oTomhA](https://www.youtube.com/watch?v=WmLw4oTomhA)
-
+- NxPC.Live vol.66 キョクメン
 ## NxPC.Live vol.64  Proof of X x NxPC.Lab
 [https://youtu.be/SiRYz0kTVTI](https://youtu.be/SiRYz0kTVTI)
 
