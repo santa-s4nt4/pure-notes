@@ -3,7 +3,7 @@
 [art work]
 [2026]-[2023]
 [Audio/Visual]
-![](../assets/61c20d209635a342a7df2192d9fa04b5218a0f5979ad565224d70cba30588ff5.webp)
+![](../assets/3ab47dba258f5b1056292517fec1ddacb320bdc79a6eb2b933af84dab84a2864.webp)
 
 Santa Naruse と[braven](https://braveeeeen.vercel.app/about)による電磁波ノイズをやったりLive Codingをやるユニット。
 2023年4月よりIAMASで結成。
