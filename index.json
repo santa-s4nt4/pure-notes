@@ -2,6 +2,30 @@
   "version": 1,
   "articles": [
     {
+      "id": "6254e06e89918fe5fdae61282fe5229a",
+      "title": "Sight / Insight",
+      "tags": [
+        "art work",
+        "2025",
+        "2024",
+        "kinetic art"
+      ],
+      "excerpt": "Sight / Insight tag [art work] [2025]-[2024] [kinetic art]  ![](assets/scrapbox-d5228ce374d256a1a353e3e794e56e7a.webp) ![](assets/scrapbox-18b687072f7ec56cfc522",
+      "updatedAt": 1798755132052,
+      "markdownPath": "posts/Sight Insight--6254e06e89918fe5fdae61282fe5229a.md",
+      "assets": [
+        "assets/229f5316e912771326f69b498d36989f758675236fa437c3afe26f058a1c8334.webp",
+        "assets/4d4ae18ecd7909d63ad16ca299c338e8838be8885f46183939185d6195764ae2.webp",
+        "assets/6221e095406948fd253994c69356512916c90c658c231037f0a44c5ecd679915.webp",
+        "assets/68b4e082ef98279b59f065d1f0fc26e884e711e1c7a24dd87de7af17ed3ff540.webp",
+        "assets/a8e9ec5ee8b0ca2784b322d262d68fe564bfe2a0b7582696f8d67d62ce5b0419.webp",
+        "assets/b943311e837e4b609ba2fe49a688190a91bb43f8b172de6d79551247b07820db.webp",
+        "assets/f75ab95fcd0425de5024d7a6ad1583be28e5b001f641764b9abc88a7d4f7efd8.webp"
+      ],
+      "contentHash": "9d1b6cc3cf65782e6288f7a60893314f926ad6ccbe362b9e722a5865cd110b6c",
+      "revision": "0c0ac30d-d7ed-4d92-b390-ea3c7c1c16d6"
+    },
+    {
       "id": "3265f06b4e087c27af7c109bbe20a90d",
       "title": "TeXのコンパイルが通らなくなったときの対処法",
       "tags": [
@@ -181,30 +205,6 @@
       "assets": [],
       "contentHash": "f3e8b12308689c5c3c8846da32e0297567af851afef7fb40185fc13b7ee3ef7b",
       "revision": "9b1c26e3-ba76-4270-9cf2-7222b22d1dda"
-    },
-    {
-      "id": "6254e06e89918fe5fdae61282fe5229a",
-      "title": "Sight / Insight",
-      "tags": [
-        "art work",
-        "2025",
-        "2024",
-        "kinetic art"
-      ],
-      "excerpt": "Sight / Insight tag [art work] [2025]-[2024] [kinetic art]  ![](assets/scrapbox-d5228ce374d256a1a353e3e794e56e7a.webp) ![](assets/scrapbox-18b687072f7ec56cfc522",
-      "updatedAt": 1798753181916,
-      "markdownPath": "posts/Sight Insight--6254e06e89918fe5fdae61282fe5229a.md",
-      "assets": [
-        "assets/229f5316e912771326f69b498d36989f758675236fa437c3afe26f058a1c8334.webp",
-        "assets/4d4ae18ecd7909d63ad16ca299c338e8838be8885f46183939185d6195764ae2.webp",
-        "assets/6221e095406948fd253994c69356512916c90c658c231037f0a44c5ecd679915.webp",
-        "assets/68b4e082ef98279b59f065d1f0fc26e884e711e1c7a24dd87de7af17ed3ff540.webp",
-        "assets/a8e9ec5ee8b0ca2784b322d262d68fe564bfe2a0b7582696f8d67d62ce5b0419.webp",
-        "assets/b943311e837e4b609ba2fe49a688190a91bb43f8b172de6d79551247b07820db.webp",
-        "assets/f75ab95fcd0425de5024d7a6ad1583be28e5b001f641764b9abc88a7d4f7efd8.webp"
-      ],
-      "contentHash": "92025b6e924d10262e2269a8fb8f7cbc0650d0a94cd2e6e887112a36b092d94f",
-      "revision": "0c0ac30d-d7ed-4d92-b390-ea3c7c1c16d6"
     },
     {
       "id": "36616fa73c0f95ef0ffbf71d376e2ae1",
