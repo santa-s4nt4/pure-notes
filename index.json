@@ -2,6 +2,23 @@
   "version": 1,
   "articles": [
     {
+      "id": "aaa296ca608ce27cfe910b04e00a76fb",
+      "title": "Points. 501-0406",
+      "tags": [
+        "art work",
+        "2026",
+        "kinetic art"
+      ],
+      "excerpt": "Points. 501-0406 tag [art work] [2026] [kinetic art] ![](assets/img_1798755789376_2423f087a9.webp)  《Points. 501-0406》は、夜の路上における光の知覚体験を捨象し、再構築したものである。装置が映す明滅する光",
+      "updatedAt": 1798756403700,
+      "markdownPath": "posts/Points. 501-0406--aaa296ca608ce27cfe910b04e00a76fb.md",
+      "assets": [
+        "assets/2423f087a9f817c1335e53d6248ef239cf3d9649d14f8ae21ff764d9f6a967c9.webp"
+      ],
+      "contentHash": "8c9f0fd565c1d5b658f6ee0af7a7bd81dbb38bf5e0db367546828fcc4ecdbd94",
+      "revision": "9b1c26e3-ba76-4270-9cf2-7222b22d1dda"
+    },
+    {
       "id": "7807335e3b1530975c8b3ccbfd47ae76",
       "title": "Morphing Identity",
       "tags": [
@@ -112,23 +129,6 @@
       ],
       "contentHash": "f0842633dcd91be1f0654734bc6cbb678174aab0b678281740164b3100fd4d04",
       "revision": "8e2b4774-3399-403b-8261-3fa75c9fc293"
-    },
-    {
-      "id": "aaa296ca608ce27cfe910b04e00a76fb",
-      "title": "Points. 501-0406",
-      "tags": [
-        "art work",
-        "2026",
-        "kinetic art"
-      ],
-      "excerpt": "Points. 501-0406 tag [art work] [2026] [kinetic art] ![](assets/img_1798755789376_2423f087a9.webp) 本作《Points. 501-0406》は、夜の路上における光の知覚体験を捨象し、再構築したものである。装置が映す明滅する",
-      "updatedAt": 1798755794518,
-      "markdownPath": "posts/Points. 501-0406--aaa296ca608ce27cfe910b04e00a76fb.md",
-      "assets": [
-        "assets/2423f087a9f817c1335e53d6248ef239cf3d9649d14f8ae21ff764d9f6a967c9.webp"
-      ],
-      "contentHash": "1c349f0816c26695383009bfb14d6e074ce71eda382e35a5ca80fee5c2558d04",
-      "revision": "9b1c26e3-ba76-4270-9cf2-7222b22d1dda"
     },
     {
       "id": "479c9ff5720d49a7f282360b88a485f9",
