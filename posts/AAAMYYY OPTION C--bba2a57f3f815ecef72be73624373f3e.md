@@ -1,6 +1,6 @@
 # AAAMYYY "OPTION C"
 
-2024, [client work](client%20work--82200cd4d093785cb17be704505c73f9.md)
+[2024], [client work]
 ![](../assets/abf25c7129d9dd4bf12370829e7008db101467e8f11e75ba672bdf6a19e1dd52.webp)
 [https://www.youtube.com/watch?v=P3YooKaVLTw](https://www.youtube.com/watch?v=P3YooKaVLTw)
 
