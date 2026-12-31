@@ -9,7 +9,7 @@ Santa Naruse と[braven](https://braveeeeen.com/)による電磁波ノイズの�
 2023年にIAMASで結成。
 
 [https://www.youtube.com/watch?v=-oitKDAsfdc](https://www.youtube.com/watch?v=-oitKDAsfdc)
-
+- NxPC.Live Vol.68 SPACEDEBRIS @Circus Tokyo
 
 ## NxPC.Live vol.66 キョクメン
 [https://www.youtube.com/watch?v=WmLw4oTomhA](https://www.youtube.com/watch?v=WmLw4oTomhA)
