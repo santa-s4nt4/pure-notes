@@ -2,6 +2,26 @@
   "version": 1,
   "articles": [
     {
+      "id": "479c9ff5720d49a7f282360b88a485f9",
+      "title": "肉の上を粘菌は通った",
+      "tags": [
+        "client work",
+        "2026",
+        "AI art",
+        "sound art",
+        "engineering"
+      ],
+      "excerpt": "肉の上を粘菌は通った tag [client work] [2026] [AI art] [sound art] [engineering] ![](assets/scrapbox-a5b8326fcc2d7d3e274505efe0a13ec1.webp) ![](assets/scrapbox-a3fc2a02b6",
+      "updatedAt": 1798753640228,
+      "markdownPath": "posts/肉の上を粘菌は通った--479c9ff5720d49a7f282360b88a485f9.md",
+      "assets": [
+        "assets/0449800fb973c4664aea44bdbd1848c694cf32b1c64b9ec0641ed0819684de7b.webp",
+        "assets/2bcc86f8240f7b02a0a79e5a476bec7fcec360852b6542ae1e515572a4e14333.webp"
+      ],
+      "contentHash": "388f5ab98aed2eab73a45c69939ebf9a812a2d1e07cabf51bff9a80c868080e7",
+      "revision": "f61cc8b1-5e49-481e-abfa-a14220eb4451"
+    },
+    {
       "id": "dc3fdafcfb15572eca6f601e18266ba3",
       "title": "ANDROID OPERA MIRROR ― Deconstruction and Rebirth ― 解体と再生",
       "tags": [
@@ -120,25 +140,6 @@
       "assets": [],
       "contentHash": "f3e8b12308689c5c3c8846da32e0297567af851afef7fb40185fc13b7ee3ef7b",
       "revision": "9b1c26e3-ba76-4270-9cf2-7222b22d1dda"
-    },
-    {
-      "id": "479c9ff5720d49a7f282360b88a485f9",
-      "title": "肉の上を粘菌は通った",
-      "tags": [
-        "client work",
-        "2026",
-        "AI art",
-        "sound art"
-      ],
-      "excerpt": "肉の上を粘菌は通った tag [client work] [2026] [AI art] [sound art] ![](assets/scrapbox-a5b8326fcc2d7d3e274505efe0a13ec1.webp) ![](assets/scrapbox-a3fc2a02b69fb099d2d83436",
-      "updatedAt": 1798753405139,
-      "markdownPath": "posts/肉の上を粘菌は通った--479c9ff5720d49a7f282360b88a485f9.md",
-      "assets": [
-        "assets/0449800fb973c4664aea44bdbd1848c694cf32b1c64b9ec0641ed0819684de7b.webp",
-        "assets/2bcc86f8240f7b02a0a79e5a476bec7fcec360852b6542ae1e515572a4e14333.webp"
-      ],
-      "contentHash": "01ede7e0066e2821464e251f460d94620eeb9ba15d9d79c39d88e9267417b471",
-      "revision": "f61cc8b1-5e49-481e-abfa-a14220eb4451"
     },
     {
       "id": "6254e06e89918fe5fdae61282fe5229a",
