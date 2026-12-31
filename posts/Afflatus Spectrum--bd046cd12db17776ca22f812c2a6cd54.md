@@ -1,6 +1,8 @@
 # Afflatus Spectrum
-
-[2022], [art work]
+## tag
+[art work]
+[2022]
+[Audio/Visual]
 ![](../assets/2224c08ca675400cc6fc258ad0c77b269e10972f39bd8c7bb21d6c1281750d32.webp)
 [https://youtu.be/6_V1suMsUAY](https://youtu.be/6_V1suMsUAY)
 ## Caption
