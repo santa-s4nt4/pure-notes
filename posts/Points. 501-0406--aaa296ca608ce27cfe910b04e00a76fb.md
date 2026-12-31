@@ -5,6 +5,7 @@
 [kinetic art]
 ![](../assets/2423f087a9f817c1335e53d6248ef239cf3d9649d14f8ae21ff764d9f6a967c9.webp)
 ![](../assets/c006120c35ac6f91913a700bac53ebee2c2ccf5edd5f035eba78ea2025a8adc4.webp)
+![](../assets/97dcb6d3490c778ef6d56fa7d90d7f074f60f4054742d705e79989554cc8a8ad.webp)
 
 ![](../assets/0e7a7cb19795d7ec32f7e4ca6243472a08e1604e162e1676e3c2ceb59c33e3c0.webp)
 
