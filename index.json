@@ -397,23 +397,6 @@
       "assets": [],
       "contentHash": "0e41d006de4e194c97526ac315708ebc2e4ab5be444bf69c66baef5b1dfa1818",
       "revision": "fd57310c-39c0-47ae-979f-da0c6e212e56"
-    },
-    {
-      "id": "32150ce642a57117dbf05392d515f4d3",
-      "title": "IAMAS OPEN HOUSE 2025 WIP",
-      "tags": [
-        "art work",
-        "2025"
-      ],
-      "excerpt": "IAMAS OPEN HOUSE 2025 WIP tag [art work] [2025]  ![](assets/scrapbox-25ed3807a7d1240758002f570c014d56.webp) ![](assets/scrapbox-83ed0b881a2e2779c73da465ab88572a",
-      "updatedAt": 1755057605000,
-      "markdownPath": "posts/IAMAS OPEN HOUSE 2025 WIP--32150ce642a57117dbf05392d515f4d3.md",
-      "assets": [
-        "assets/687cc851eb9020ae02b8566cad5800e2261d22af1de4eb735ce814daa62d61e1.webp",
-        "assets/ba930a3124f1bc1144a6cd7b3a005595f47741064af1c59ea605e5ed6927d5e5.webp"
-      ],
-      "contentHash": "7f6ff2c3c6d1d6d3fba7188527c117838045907bab6699e49c87ecbe95a6a2fe",
-      "revision": "f2ccdea7-001b-43ce-bbbd-2ffe0132d04d"
     }
   ],
   "states": {
@@ -526,8 +509,8 @@
       "visibility": "private"
     },
     "32150ce642a57117dbf05392d515f4d3": {
-      "revision": "f2ccdea7-001b-43ce-bbbd-2ffe0132d04d",
-      "visibility": "public"
+      "revision": "6629a447-cf56-42aa-8953-e4f5e2d1ef6d",
+      "visibility": "private"
     }
   }
 }
