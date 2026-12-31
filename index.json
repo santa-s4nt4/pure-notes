@@ -30,20 +30,6 @@
       "revision": "b2c075c5-8242-4d81-9b40-1e7e221789e3"
     },
     {
-      "id": "3b8e60f7c9f84ad88763037d3e1cd845",
-      "title": "DIYテスト",
-      "tags": [
-        "diy",
-        "software"
-      ],
-      "excerpt": "DIYテスト tag [diy] [software]  これは〇〇です。  link - hoge - hoge - hoge",
-      "updatedAt": 1798742574185,
-      "markdownPath": "posts/DIYテスト--3b8e60f7c9f84ad88763037d3e1cd845.md",
-      "assets": [],
-      "contentHash": "77379d3e2e476beaa6a0a926ef14e754d8f0a07c07701926f58418d5f4c8630c",
-      "revision": "077d598c-981f-443b-b486-fe46e8e5a1cc"
-    },
-    {
       "id": "7807335e3b1530975c8b3ccbfd47ae76",
       "title": "Morphing Identity",
       "tags": [
@@ -484,8 +470,8 @@
       "visibility": "public"
     },
     "3b8e60f7c9f84ad88763037d3e1cd845": {
-      "revision": "077d598c-981f-443b-b486-fe46e8e5a1cc",
-      "visibility": "public"
+      "revision": "35a9e8d7-7ef8-457e-a630-7e78395815c8",
+      "visibility": "private"
     },
     "db6e15c554eae32d4623617d0d042706": {
       "revision": "b2c075c5-8242-4d81-9b40-1e7e221789e3",
