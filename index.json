@@ -2,6 +2,23 @@
   "version": 1,
   "articles": [
     {
+      "id": "aaa296ca608ce27cfe910b04e00a76fb",
+      "title": "Points. 501-0406",
+      "tags": [
+        "art work",
+        "2026",
+        "kinetic art"
+      ],
+      "excerpt": "Points. 501-0406 tag [art work] [2026] [kinetic art] ![](assets/img_1798755789376_2423f087a9.webp) 本作《Points. 501-0406》は、夜の路上における光の知覚体験を捨象し、再構築したものである。装置が映す明滅する",
+      "updatedAt": 1798755794518,
+      "markdownPath": "posts/Points. 501-0406--aaa296ca608ce27cfe910b04e00a76fb.md",
+      "assets": [
+        "assets/2423f087a9f817c1335e53d6248ef239cf3d9649d14f8ae21ff764d9f6a967c9.webp"
+      ],
+      "contentHash": "1c349f0816c26695383009bfb14d6e074ce71eda382e35a5ca80fee5c2558d04",
+      "revision": "9b1c26e3-ba76-4270-9cf2-7222b22d1dda"
+    },
+    {
       "id": "479c9ff5720d49a7f282360b88a485f9",
       "title": "肉の上を粘菌は通った",
       "tags": [
@@ -190,21 +207,6 @@
       ],
       "contentHash": "fc09aab66d2a2e6fb0df70bd5aa1f0cd51c700369dece713fff7a97d2dd4aa51",
       "revision": "8e2b4774-3399-403b-8261-3fa75c9fc293"
-    },
-    {
-      "id": "aaa296ca608ce27cfe910b04e00a76fb",
-      "title": "Points. 501-0406",
-      "tags": [
-        "art work",
-        "2026",
-        "kinetic art"
-      ],
-      "excerpt": "Points. 501-0406 tag [art work] [2026] [kinetic art]  本作《Points. 501-0406》は、夜の路上における光の知覚体験を捨象し、再構築したものである。装置が映す明滅する光を鑑賞者が見つめるとき、人間の認知は限られた視覚情報を補完し、点在する光から一つの〈アニ",
-      "updatedAt": 1798753471840,
-      "markdownPath": "posts/Points. 501-0406--aaa296ca608ce27cfe910b04e00a76fb.md",
-      "assets": [],
-      "contentHash": "f3e8b12308689c5c3c8846da32e0297567af851afef7fb40185fc13b7ee3ef7b",
-      "revision": "9b1c26e3-ba76-4270-9cf2-7222b22d1dda"
     },
     {
       "id": "36616fa73c0f95ef0ffbf71d376e2ae1",
