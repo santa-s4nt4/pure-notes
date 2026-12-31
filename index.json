@@ -2,6 +2,26 @@
   "version": 1,
   "articles": [
     {
+      "id": "479c9ff5720d49a7f282360b88a485f9",
+      "title": "肉の上を粘菌は通った",
+      "tags": [
+        "client work",
+        "2026",
+        "AI art",
+        "sound art",
+        "engineering"
+      ],
+      "excerpt": "肉の上を粘菌は通った tag [client work] [2026] [AI art] [sound art] [engineering] ![](assets/scrapbox-a5b8326fcc2d7d3e274505efe0a13ec1.webp) ![](assets/scrapbox-a3fc2a02b6",
+      "updatedAt": 1798755695022,
+      "markdownPath": "posts/肉の上を粘菌は通った--479c9ff5720d49a7f282360b88a485f9.md",
+      "assets": [
+        "assets/0449800fb973c4664aea44bdbd1848c694cf32b1c64b9ec0641ed0819684de7b.webp",
+        "assets/2bcc86f8240f7b02a0a79e5a476bec7fcec360852b6542ae1e515572a4e14333.webp"
+      ],
+      "contentHash": "e800c20ca77469685825ba10906f9a1bf701a51740a9545b44648602de3eae19",
+      "revision": "f61cc8b1-5e49-481e-abfa-a14220eb4451"
+    },
+    {
       "id": "6254e06e89918fe5fdae61282fe5229a",
       "title": "Sight / Insight",
       "tags": [
@@ -116,26 +136,6 @@
       ],
       "contentHash": "a9d66413947175a579a7515466cc24fd88414d97dcc091a521f5606978d33b49",
       "revision": "23712569-4f66-486d-a24e-5334d924dfb5"
-    },
-    {
-      "id": "479c9ff5720d49a7f282360b88a485f9",
-      "title": "肉の上を粘菌は通った",
-      "tags": [
-        "client work",
-        "2026",
-        "AI art",
-        "sound art",
-        "engineering"
-      ],
-      "excerpt": "肉の上を粘菌は通った tag [client work] [2026] [AI art] [sound art] [engineering] ![](assets/scrapbox-a5b8326fcc2d7d3e274505efe0a13ec1.webp) ![](assets/scrapbox-a3fc2a02b6",
-      "updatedAt": 1798753640228,
-      "markdownPath": "posts/肉の上を粘菌は通った--479c9ff5720d49a7f282360b88a485f9.md",
-      "assets": [
-        "assets/0449800fb973c4664aea44bdbd1848c694cf32b1c64b9ec0641ed0819684de7b.webp",
-        "assets/2bcc86f8240f7b02a0a79e5a476bec7fcec360852b6542ae1e515572a4e14333.webp"
-      ],
-      "contentHash": "388f5ab98aed2eab73a45c69939ebf9a812a2d1e07cabf51bff9a80c868080e7",
-      "revision": "f61cc8b1-5e49-481e-abfa-a14220eb4451"
     },
     {
       "id": "0dada83e138756c0c59876b59a0b2010",
