@@ -5,13 +5,14 @@
       "id": "3b8e60f7c9f84ad88763037d3e1cd845",
       "title": "DIYテスト",
       "tags": [
-        "DIY"
+        "DIY",
+        "software"
       ],
-      "excerpt": "DIYテスト tag [DIY]  これは〇〇です。  link - hoge - hoge - hoge",
-      "updatedAt": 1798742513671,
+      "excerpt": "DIYテスト tag [DIY] [software]  これは〇〇です。  link - hoge - hoge - hoge",
+      "updatedAt": 1798742528879,
       "markdownPath": "posts/DIYテスト--3b8e60f7c9f84ad88763037d3e1cd845.md",
       "assets": [],
-      "contentHash": "7d549cd60a196575766566b53af8bb38df29debb326ba1a8e748474356e4cf93",
+      "contentHash": "f2f9a53de6156127c0d8a2ac451c118f17e343ff035ef20958b65af61ca29f9c",
       "revision": "077d598c-981f-443b-b486-fe46e8e5a1cc"
     },
     {
