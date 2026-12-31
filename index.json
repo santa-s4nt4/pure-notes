@@ -8,10 +8,10 @@
         "technique"
       ],
       "excerpt": "pmsetを使ってMacで自動起動/シャットダウンを行う tag [technique]  Ventura以降はシステム環境設定から自動起動/シャットダウンをすることができなくなったのを展示前日に気づいたのでコマンドラインツールの[https://support.apple.com/ja-jp/guide/mac-he",
-      "updatedAt": 1798753897555,
+      "updatedAt": 1798753907011,
       "markdownPath": "posts/pmsetを使ってMacで自動起動 シャットダウンを行う--fee50115619dc575bfb2bec552266f77.md",
       "assets": [],
-      "contentHash": "1b80869fc7cb91b9220f7ed555078e46821f4f5c729d5a66c67413067e9d102a",
+      "contentHash": "e95769f7a28f0aa878367f0a31ddb90baa1c9e9d4fe5c903993f16c053fd201e",
       "revision": "0d502c7a-9a41-4866-8ace-f1c7509e49f3"
     },
     {
