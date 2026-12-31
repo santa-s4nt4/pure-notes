@@ -3,7 +3,7 @@
 [client work]
 [2024]
 [AI art]
-[live performance]
+[performance]
 
 ![](../assets/148eadc3fcdeb042af6b92d6649473b8e7c7c907497475120c27bb035f88caaa.webp)
 - Photo by Kenshu Shintsubo（写真：新津保建秀）©︎ATAK
