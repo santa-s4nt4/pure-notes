@@ -17,5 +17,5 @@
 - Santa Naruse
 
 ## Exhibition/Events
-- やわらかなスーパー・ハイウェイ
+- [やわらかなスーパー・ハイウェイ](https://upandcoming.tamabi.ac.jp/exhibitions/n018/)
 - [HOMEWORKS 2025 10th Anniversary](https://instabu.net/)
