@@ -2,6 +2,24 @@
   "version": 1,
   "articles": [
     {
+      "id": "3ce3c9b6f9285c14ca928a2af4a92665",
+      "title": "Interactive Afflatus",
+      "tags": [
+        "2023",
+        "2022",
+        "art work"
+      ],
+      "excerpt": "Interactive Afflatus tag [2023]-[2022], [art work] ![](assets/scrapbox-fd023cce6910ce5ba711e7c1e8d6277c.webp) ![](assets/scrapbox-2da1353a63c2876b69ea9022e51dfe",
+      "updatedAt": 1798742114261,
+      "markdownPath": "posts/Interactive Afflatus--3ce3c9b6f9285c14ca928a2af4a92665.md",
+      "assets": [
+        "assets/0845fddde64a271581602aa9ba80673326271a987606f0237aaea9e6c678dbb3.webp",
+        "assets/38a54396397c84ca95458ba56e6da8ff86035176c007d4b1d0bb01281585acb0.webp"
+      ],
+      "contentHash": "255d52d3c30ae15d575356a576f1c33cd76c3dc58ad881f1303a838191c465e7",
+      "revision": "01f61621-7f9f-4d52-ba9d-9a9e90f3fbd3"
+    },
+    {
       "id": "7807335e3b1530975c8b3ccbfd47ae76",
       "title": "Morphing Identity",
       "tags": [
@@ -86,24 +104,6 @@
       ],
       "contentHash": "85e348035b5ad2abc191e6488e2547d6d5e57a5886dd4b01423ce61b07c6b2b9",
       "revision": "8e2b4774-3399-403b-8261-3fa75c9fc293"
-    },
-    {
-      "id": "3ce3c9b6f9285c14ca928a2af4a92665",
-      "title": "Interactive Afflatus",
-      "tags": [
-        "2023",
-        "2022",
-        "art work"
-      ],
-      "excerpt": "Interactive Afflatus  [2023]-[2022], [art work] ![](assets/scrapbox-fd023cce6910ce5ba711e7c1e8d6277c.webp) ![](assets/scrapbox-2da1353a63c2876b69ea9022e51dfe23.",
-      "updatedAt": 1798737190341,
-      "markdownPath": "posts/Interactive Afflatus--3ce3c9b6f9285c14ca928a2af4a92665.md",
-      "assets": [
-        "assets/0845fddde64a271581602aa9ba80673326271a987606f0237aaea9e6c678dbb3.webp",
-        "assets/38a54396397c84ca95458ba56e6da8ff86035176c007d4b1d0bb01281585acb0.webp"
-      ],
-      "contentHash": "4f28699344f3096605c687895ad30deb5b48751e480ae87ba80ed8133a3b7a84",
-      "revision": "01f61621-7f9f-4d52-ba9d-9a9e90f3fbd3"
     },
     {
       "id": "3dc882521ad247f59caf5adb90372cd9",
