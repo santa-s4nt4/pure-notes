@@ -2,6 +2,24 @@
   "version": 1,
   "articles": [
     {
+      "id": "5899eaa38a272fd71a338a1075352ce1",
+      "title": "electric catfish",
+      "tags": [
+        "art work",
+        "2026",
+        "2023",
+        "Audio/Visual"
+      ],
+      "excerpt": "electric catfish tag [art work] [2026]-[2023] [Audio/Visual] ![](assets/scrapbox-6baf949768b571eb24378e25e507fe27.webp)  Santa Naruse と[https://braveeeeen.verce",
+      "updatedAt": 1798759292456,
+      "markdownPath": "posts/electric catfish--5899eaa38a272fd71a338a1075352ce1.md",
+      "assets": [
+        "assets/3ab47dba258f5b1056292517fec1ddacb320bdc79a6eb2b933af84dab84a2864.webp"
+      ],
+      "contentHash": "0ba54dfbd39e040f8842e5ef4d99fc567ae45cae40afacede4cda4e0c6130b48",
+      "revision": "76f0c98a-ce58-4156-9bf4-c50085169e41"
+    },
+    {
       "id": "479c9ff5720d49a7f282360b88a485f9",
       "title": "肉の上を粘菌は通った",
       "tags": [
@@ -38,24 +56,6 @@
       ],
       "contentHash": "b64ca71312992c24a7f6658f5d997657397c175e7b748c8d7ac4c7920f708588",
       "revision": "64c33da6-a873-4ebd-b116-d93f430cac5f"
-    },
-    {
-      "id": "5899eaa38a272fd71a338a1075352ce1",
-      "title": "electric catfish",
-      "tags": [
-        "art work",
-        "2026",
-        "2023",
-        "Audio/Visual"
-      ],
-      "excerpt": "electric catfish tag [art work] [2026]-[2023] [Audio/Visual] ![](assets/scrapbox-6baf949768b571eb24378e25e507fe27.webp)  Santa Naruse と[https://braveeeeen.verce",
-      "updatedAt": 1798758644144,
-      "markdownPath": "posts/electric catfish--5899eaa38a272fd71a338a1075352ce1.md",
-      "assets": [
-        "assets/3ab47dba258f5b1056292517fec1ddacb320bdc79a6eb2b933af84dab84a2864.webp"
-      ],
-      "contentHash": "8e59826076c7ad14f17d30684b62870f21f888d75ad96744e8bdae70236c42ab",
-      "revision": "76f0c98a-ce58-4156-9bf4-c50085169e41"
     },
     {
       "id": "3dc882521ad247f59caf5adb90372cd9",

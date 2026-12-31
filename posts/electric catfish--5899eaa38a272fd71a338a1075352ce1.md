@@ -6,9 +6,8 @@
 ![](../assets/3ab47dba258f5b1056292517fec1ddacb320bdc79a6eb2b933af84dab84a2864.webp)
 
 Santa Naruse と[braven](https://braveeeeen.vercel.app/about)による電磁波ノイズをやったりLive Codingをやるユニット。
-2023年4月よりIAMASで結成。
+2023年4月にIAMASで結成。
 
-## NxPC.Live Vol.68 SPACEDEBRIS @Circus Tokyo
 [https://www.youtube.com/watch?v=-oitKDAsfdc](https://www.youtube.com/watch?v=-oitKDAsfdc)
 
 ## NxPC.Live vol.66 キョクメン
