@@ -2,6 +2,31 @@
   "version": 1,
   "articles": [
     {
+      "id": "3dc882521ad247f59caf5adb90372cd9",
+      "title": "About",
+      "tags": [
+        "Sight / Insight",
+        "Sonic Aquarium",
+        "Points. 501-0406",
+        "肉の上を粘菌は通った",
+        "ANDROID OPERA MIRROR ― Deconstruction and Rebirth ― 解体と再生",
+        "VJ works",
+        "ANDROID OPERA TOKYO",
+        "AAAMYYY \"OPTION C\"",
+        "Interactive Afflatus",
+        "Morphing Identity",
+        "Afflatus Spectrum"
+      ],
+      "excerpt": "About ![](assets/img_1795617876970_53b57a4f44.webp) 成瀬 陽太 / Santa NARUSE アーティスト / 映像作家。 2000年生まれ。大阪府出身。2023年、慶應義塾大学環境情報学部卒業。2025年、情報科学芸術大学院大学(IAMAS) メディア表現専攻博士前",
+      "updatedAt": 1798733170192,
+      "markdownPath": "posts/About--3dc882521ad247f59caf5adb90372cd9.md",
+      "assets": [
+        "assets/53b57a4f44cd2006fec8b9d7def037d407b9260f0bb231d9345721c9f2306cdf.webp"
+      ],
+      "contentHash": "1a937f4ef1c2ad8f6d58b91bf3ec79e3371be2bd31dbc9eee59bf9b56df89a3c",
+      "revision": "94afa8b3-4a8c-4351-9c60-eebe31dff489"
+    },
+    {
       "id": "3ce3c9b6f9285c14ca928a2af4a92665",
       "title": "Interactive Afflatus",
       "tags": [],
@@ -93,31 +118,6 @@
       ],
       "contentHash": "b5dcc465bcd44af7784b6a85358cdf1ba3b54321228cef06b6e6a70a765a4dc6",
       "revision": "76f0c98a-ce58-4156-9bf4-c50085169e41"
-    },
-    {
-      "id": "3dc882521ad247f59caf5adb90372cd9",
-      "title": "About",
-      "tags": [
-        "Sight / Insight",
-        "Interactive Afflatus",
-        "Sonic Aquarium",
-        "Points. 501-0406",
-        "肉の上を粘菌は通った",
-        "ANDROID OPERA MIRROR ― Deconstruction and Rebirth ― 解体と再生",
-        "VJ works",
-        "ANDROID OPERA TOKYO",
-        "AAAMYYY \"OPTION C\"",
-        "Morphing Identity",
-        "Afflatus Spectrum"
-      ],
-      "excerpt": "About ![](assets/img_1795617876970_53b57a4f44.webp) 成瀬 陽太 / Santa NARUSE アーティスト / 映像作家。 2000年生まれ。大阪府出身。2023年、慶應義塾大学環境情報学部卒業。2025年、情報科学芸術大学院大学(IAMAS) メディア表現専攻博士前",
-      "updatedAt": 1795617835174,
-      "markdownPath": "posts/About--3dc882521ad247f59caf5adb90372cd9.md",
-      "assets": [
-        "assets/53b57a4f44cd2006fec8b9d7def037d407b9260f0bb231d9345721c9f2306cdf.webp"
-      ],
-      "contentHash": "f9729aae6238b100d90bf19e31d6347ce4b56cea08a1fd879407315906162c6d",
-      "revision": "94afa8b3-4a8c-4351-9c60-eebe31dff489"
     },
     {
       "id": "3b639e90460941e8982d6976149fd9bb",
