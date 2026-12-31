@@ -10,6 +10,7 @@ Santa Naruse と[braven](https://braveeeeen.com/)による電磁波ノイズの�
 
 [https://www.youtube.com/watch?v=-oitKDAsfdc](https://www.youtube.com/watch?v=-oitKDAsfdc)
 
+
 ## NxPC.Live vol.66 キョクメン
 [https://www.youtube.com/watch?v=WmLw4oTomhA](https://www.youtube.com/watch?v=WmLw4oTomhA)
 
