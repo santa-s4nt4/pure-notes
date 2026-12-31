@@ -2,6 +2,19 @@
   "version": 1,
   "articles": [
     {
+      "id": "fee50115619dc575bfb2bec552266f77",
+      "title": "pmsetを使ってMacで自動起動/シャットダウンを行う",
+      "tags": [
+        "technique"
+      ],
+      "excerpt": "pmsetを使ってMacで自動起動/シャットダウンを行う tag [technique]  Ventura以降はシステム環境設定から自動起動/シャットダウンをすることができなくなったのを展示前日に気づいたのでコマンドラインツールの[https://support.apple.com/ja-jp/guide/mac-he",
+      "updatedAt": 1798753897555,
+      "markdownPath": "posts/pmsetを使ってMacで自動起動 シャットダウンを行う--fee50115619dc575bfb2bec552266f77.md",
+      "assets": [],
+      "contentHash": "1b80869fc7cb91b9220f7ed555078e46821f4f5c729d5a66c67413067e9d102a",
+      "revision": "0d502c7a-9a41-4866-8ace-f1c7509e49f3"
+    },
+    {
       "id": "3b639e90460941e8982d6976149fd9bb",
       "title": "アモーダル補完を使ったデザインツール あ！もーだる",
       "tags": [
@@ -302,19 +315,6 @@
       "assets": [],
       "contentHash": "4d28bc58586b47271b15fb2fa131ae2e02fd9b4ba5080b244146a57e94997fc1",
       "revision": "0818f7e4-9c41-44d5-8c75-158d4b3a37a2"
-    },
-    {
-      "id": "fee50115619dc575bfb2bec552266f77",
-      "title": "pmsetを使ってMacで自動起動/シャットダウンを行う",
-      "tags": [
-        "technique"
-      ],
-      "excerpt": "pmsetを使ってMacで自動起動/シャットダウンを行う tag [technique]  Ventura以降はシステム環境設定から自動起動/シャットダウンをすることができなくなったのを展示前日に気づいたのでコマンドラインツールの[https://support.apple.com/ja-jp/guide/mac-he",
-      "updatedAt": 1771521118000,
-      "markdownPath": "posts/pmsetを使ってMacで自動起動 シャットダウンを行う--fee50115619dc575bfb2bec552266f77.md",
-      "assets": [],
-      "contentHash": "67363e1cb110d15a5acacb4e8d0042434a9ad040b4bf46d2491a20a931fe5326",
-      "revision": "0d502c7a-9a41-4866-8ace-f1c7509e49f3"
     },
     {
       "id": "3c0815916cd41e080986ba5b441b31fb",
