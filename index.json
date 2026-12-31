@@ -255,19 +255,6 @@
       "revision": "23712569-4f66-486d-a24e-5334d924dfb5"
     },
     {
-      "id": "2ee90657864a6633ea76490b4c9e6a2d",
-      "title": "AntigravityでPlatformIOが起動しない場合の解決法",
-      "tags": [
-        "technique"
-      ],
-      "excerpt": "AntigravityでPlatformIOが起動しない場合の解決法 tag [technique]  2026/2/10時点で、AntigravityでPlatformIOが初期化画面で止まって起動しない問題がある。  これはAntigravityの中で拡張機能の内部IDが正しく認識されていないことが原因のよう。 -",
-      "updatedAt": 1778447697000,
-      "markdownPath": "posts/AntigravityでPlatformIOが起動しない場合の解決法--2ee90657864a6633ea76490b4c9e6a2d.md",
-      "assets": [],
-      "contentHash": "f3e30d245bc5b38eb06b1596d7bd5f95cc039aed32841509fe6742dd8ab2e263",
-      "revision": "3826f502-2dbb-4a1a-b2c9-ee8e6f0d979a"
-    },
-    {
       "id": "479c9ff5720d49a7f282360b88a485f9",
       "title": "肉の上を粘菌は通った",
       "tags": [
@@ -491,8 +478,8 @@
       "visibility": "public"
     },
     "2ee90657864a6633ea76490b4c9e6a2d": {
-      "revision": "3826f502-2dbb-4a1a-b2c9-ee8e6f0d979a",
-      "visibility": "public"
+      "revision": "e3aa26c4-4e31-4d53-8f83-5fedfabc24b2",
+      "visibility": "private"
     },
     "aaa296ca608ce27cfe910b04e00a76fb": {
       "revision": "9b1c26e3-ba76-4270-9cf2-7222b22d1dda",
