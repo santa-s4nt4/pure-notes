@@ -15,7 +15,6 @@
 
 ## Credit
 - Santa Naruse
-  - Artist / Programmer
 
 ## Exhibition/Events
 - [HOMEWORKS 2025 10th Anniversary](https://instabu.net/)
