@@ -2,7 +2,8 @@
 ## tag
 [client work]
 [2024]
-[video production]
+[Audio/Visual]
+[performance]
 ![](../assets/abf25c7129d9dd4bf12370829e7008db101467e8f11e75ba672bdf6a19e1dd52.webp)
 [https://www.youtube.com/watch?v=P3YooKaVLTw](https://www.youtube.com/watch?v=P3YooKaVLTw)
 
