@@ -2,6 +2,19 @@
   "version": 1,
   "articles": [
     {
+      "id": "3b8e60f7c9f84ad88763037d3e1cd845",
+      "title": "DIYテスト",
+      "tags": [
+        "DIY"
+      ],
+      "excerpt": "DIYテスト tag [DIY]  これは〇〇です。  link - hoge - hoge - hoge",
+      "updatedAt": 1798742513671,
+      "markdownPath": "posts/DIYテスト--3b8e60f7c9f84ad88763037d3e1cd845.md",
+      "assets": [],
+      "contentHash": "7d549cd60a196575766566b53af8bb38df29debb326ba1a8e748474356e4cf93",
+      "revision": "077d598c-981f-443b-b486-fe46e8e5a1cc"
+    },
+    {
       "id": "7807335e3b1530975c8b3ccbfd47ae76",
       "title": "Morphing Identity",
       "tags": [
@@ -195,6 +208,10 @@
     },
     "bd046cd12db17776ca22f812c2a6cd54": {
       "revision": "8e2b4774-3399-403b-8261-3fa75c9fc293",
+      "visibility": "public"
+    },
+    "3b8e60f7c9f84ad88763037d3e1cd845": {
+      "revision": "077d598c-981f-443b-b486-fe46e8e5a1cc",
       "visibility": "public"
     }
   }
