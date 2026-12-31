@@ -6,7 +6,7 @@
 ![](../assets/3ab47dba258f5b1056292517fec1ddacb320bdc79a6eb2b933af84dab84a2864.webp)
 
 Santa Naruse と[braven](https://braveeeeen.com/)による電磁波ノイズの演奏やLive Codingを行うAudio/Visualユニット。
-2023年4月にIAMASで結成。
+2023年にIAMASで結成。
 
 [https://www.youtube.com/watch?v=-oitKDAsfdc](https://www.youtube.com/watch?v=-oitKDAsfdc)
 
