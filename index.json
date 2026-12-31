@@ -2,6 +2,22 @@
   "version": 1,
   "articles": [
     {
+      "id": "bd046cd12db17776ca22f812c2a6cd54",
+      "title": "Afflatus Spectrum",
+      "tags": [
+        "2022",
+        "art work"
+      ],
+      "excerpt": "Afflatus Spectrum  [2022], [art work] ![](assets/scrapbox-1c82a7561620cb280fc21e9b613797dd.webp) [https://youtu.be/6_V1suMsUAY] Caption 「Afflatus Spectrum」は人間と人",
+      "updatedAt": 1798741793959,
+      "markdownPath": "posts/Afflatus Spectrum--bd046cd12db17776ca22f812c2a6cd54.md",
+      "assets": [
+        "assets/2224c08ca675400cc6fc258ad0c77b269e10972f39bd8c7bb21d6c1281750d32.webp"
+      ],
+      "contentHash": "85e348035b5ad2abc191e6488e2547d6d5e57a5886dd4b01423ce61b07c6b2b9",
+      "revision": "8e2b4774-3399-403b-8261-3fa75c9fc293"
+    },
+    {
       "id": "3ce3c9b6f9285c14ca928a2af4a92665",
       "title": "Interactive Afflatus",
       "tags": [
@@ -36,19 +52,6 @@
       ],
       "contentHash": "7d06162de61c2536c190d878ae477f41cbb74293ce0ced63996cef4592d637aa",
       "revision": "94afa8b3-4a8c-4351-9c60-eebe31dff489"
-    },
-    {
-      "id": "bd046cd12db17776ca22f812c2a6cd54",
-      "title": "Afflatus Spectrum",
-      "tags": [],
-      "excerpt": "Afflatus Spectrum  2022, [art work](art%20work--c65f149b664a2d0cef9d8059ce89155c.md) ![](assets/scrapbox-1c82a7561620cb280fc21e9b613797dd.webp) [https://youtu.b",
-      "updatedAt": 1795768425192,
-      "markdownPath": "posts/Afflatus Spectrum--bd046cd12db17776ca22f812c2a6cd54.md",
-      "assets": [
-        "assets/2224c08ca675400cc6fc258ad0c77b269e10972f39bd8c7bb21d6c1281750d32.webp"
-      ],
-      "contentHash": "29262a220331e3fe37efe8bedf24e76e5ab4e63ca15ffcf399a0b5dedf4bd9f8",
-      "revision": "8e2b4774-3399-403b-8261-3fa75c9fc293"
     },
     {
       "id": "dc3fdafcfb15572eca6f601e18266ba3",
