@@ -2,6 +2,32 @@
   "version": 1,
   "articles": [
     {
+      "id": "db6e15c554eae32d4623617d0d042706",
+      "title": "ともだちのwebページ",
+      "tags": [
+        "よもやま話"
+      ],
+      "excerpt": "ともだちのwebページ tag [よもやま話]  - [https://scrapbox.io/msrtainaka/]   - 對中優 (IAMASの同期) - [https://braveeeeen.com/]   - braven (IAMASの同期) - [https://www.izakikosei.com/",
+      "updatedAt": 1798748842000,
+      "markdownPath": "posts/ともだちのwebページ--db6e15c554eae32d4623617d0d042706.md",
+      "assets": [],
+      "contentHash": "cebc90f743d78978da05a3e9a94f473706fdb90273b7fbe8bc3088ce129ee6c5",
+      "revision": "b2c075c5-8242-4d81-9b40-1e7e221789e3"
+    },
+    {
+      "id": "36616fa73c0f95ef0ffbf71d376e2ae1",
+      "title": "json2midi converter",
+      "tags": [
+        "diy"
+      ],
+      "excerpt": "json2midi converter tag [diy]  jsonファイルからmidiファイルに変換するウェブサイトを作った。 - [https://santa-s4nt4.github.io/json2midi_converter/]  最初はTouchDesignerでコネコネしたデータをMax for Liv",
+      "updatedAt": 1798748789000,
+      "markdownPath": "posts/json2midi converter--36616fa73c0f95ef0ffbf71d376e2ae1.md",
+      "assets": [],
+      "contentHash": "a2d6db4ba866ed956dff3c3e826147ad91cdf20ecd83175f3c904ad2fb5cc6e7",
+      "revision": "1706d73f-1d27-46a0-96f4-d4542de4c5c0"
+    },
+    {
       "id": "3b8e60f7c9f84ad88763037d3e1cd845",
       "title": "DIYテスト",
       "tags": [
@@ -172,6 +198,250 @@
       ],
       "contentHash": "7d06162de61c2536c190d878ae477f41cbb74293ce0ced63996cef4592d637aa",
       "revision": "94afa8b3-4a8c-4351-9c60-eebe31dff489"
+    },
+    {
+      "id": "38df613de2cf6793f8d76c7b5ee75a68",
+      "title": "yt-dlpでよく使うコマンド",
+      "tags": [
+        "technique"
+      ],
+      "excerpt": "yt-dlpでよく使うコマンド tag [technique]  youtube動画を秒数指定でダウンロードする方法 - zsh    ```   yt-dlp -f \"bv*[ext=mp4]+ba[ext=m4a]/b[ext=mp4]/best\" --download-sections \"*2:31:04-2:3",
+      "updatedAt": 1798660825000,
+      "markdownPath": "posts/yt-dlpでよく使うコマンド--38df613de2cf6793f8d76c7b5ee75a68.md",
+      "assets": [],
+      "contentHash": "4d28bc58586b47271b15fb2fa131ae2e02fd9b4ba5080b244146a57e94997fc1",
+      "revision": "0818f7e4-9c41-44d5-8c75-158d4b3a37a2"
+    },
+    {
+      "id": "aaa296ca608ce27cfe910b04e00a76fb",
+      "title": "Points. 501-0406",
+      "tags": [
+        "art work",
+        "2026"
+      ],
+      "excerpt": "Points. 501-0406 tag [art work] [2026]  Caption 本作《Points. 501-0406》は、夜の路上における光の知覚体験を捨象し、再構築したものである。装置が映す明滅する光を鑑賞者が見つめるとき、人間の認知は限られた視覚情報を補完し、点在する光から一つの〈アニメーション〉",
+      "updatedAt": 1795614089009,
+      "markdownPath": "posts/Points. 501-0406--aaa296ca608ce27cfe910b04e00a76fb.md",
+      "assets": [],
+      "contentHash": "4f2c34edcf1eaee2f3702c84a511ee86ce3e3636744588c4f3b0427780486593",
+      "revision": "9b1c26e3-ba76-4270-9cf2-7222b22d1dda"
+    },
+    {
+      "id": "4e2d49b50e830a09569b457ee725b48a",
+      "title": "ANDROID OPERA TOKYO",
+      "tags": [
+        "client work",
+        "2024"
+      ],
+      "excerpt": "ANDROID OPERA TOKYO tag [client work] [2024]  ![](assets/scrapbox-87551c13c6b7826670cce7317835feed.webp) - Photo by Kenshu Shintsubo（写真：新津保建秀）©︎ATAK  Overview 6",
+      "updatedAt": 1795614089008,
+      "markdownPath": "posts/ANDROID OPERA TOKYO--4e2d49b50e830a09569b457ee725b48a.md",
+      "assets": [
+        "assets/148eadc3fcdeb042af6b92d6649473b8e7c7c907497475120c27bb035f88caaa.webp"
+      ],
+      "contentHash": "7311d99535cfa8799ec464f68d147d2029caf7130b061ed488bd1d54c7c0cd84",
+      "revision": "23712569-4f66-486d-a24e-5334d924dfb5"
+    },
+    {
+      "id": "6254e06e89918fe5fdae61282fe5229a",
+      "title": "Sight / Insight",
+      "tags": [
+        "art work",
+        "2025",
+        "2024"
+      ],
+      "excerpt": "Sight / Insight tag [art work] [2025]-[2024]  ![](assets/scrapbox-d5228ce374d256a1a353e3e794e56e7a.webp)  ![](assets/scrapbox-18b687072f7ec56cfc522d99c920bf37.w",
+      "updatedAt": 1795614089008,
+      "markdownPath": "posts/Sight Insight--6254e06e89918fe5fdae61282fe5229a.md",
+      "assets": [
+        "assets/229f5316e912771326f69b498d36989f758675236fa437c3afe26f058a1c8334.webp",
+        "assets/4d4ae18ecd7909d63ad16ca299c338e8838be8885f46183939185d6195764ae2.webp",
+        "assets/6221e095406948fd253994c69356512916c90c658c231037f0a44c5ecd679915.webp",
+        "assets/68b4e082ef98279b59f065d1f0fc26e884e711e1c7a24dd87de7af17ed3ff540.webp",
+        "assets/a8e9ec5ee8b0ca2784b322d262d68fe564bfe2a0b7582696f8d67d62ce5b0419.webp",
+        "assets/b943311e837e4b609ba2fe49a688190a91bb43f8b172de6d79551247b07820db.webp",
+        "assets/f75ab95fcd0425de5024d7a6ad1583be28e5b001f641764b9abc88a7d4f7efd8.webp"
+      ],
+      "contentHash": "68b8930c5a9644e8821409d7330407bfb12f922b2a3e51d5f2520579c2845169",
+      "revision": "0c0ac30d-d7ed-4d92-b390-ea3c7c1c16d6"
+    },
+    {
+      "id": "2ee90657864a6633ea76490b4c9e6a2d",
+      "title": "AntigravityでPlatformIOが起動しない場合の解決法",
+      "tags": [
+        "technique"
+      ],
+      "excerpt": "AntigravityでPlatformIOが起動しない場合の解決法 tag [technique]  2026/2/10時点で、AntigravityでPlatformIOが初期化画面で止まって起動しない問題がある。  これはAntigravityの中で拡張機能の内部IDが正しく認識されていないことが原因のよう。 -",
+      "updatedAt": 1778447697000,
+      "markdownPath": "posts/AntigravityでPlatformIOが起動しない場合の解決法--2ee90657864a6633ea76490b4c9e6a2d.md",
+      "assets": [],
+      "contentHash": "f3e30d245bc5b38eb06b1596d7bd5f95cc039aed32841509fe6742dd8ab2e263",
+      "revision": "3826f502-2dbb-4a1a-b2c9-ee8e6f0d979a"
+    },
+    {
+      "id": "479c9ff5720d49a7f282360b88a485f9",
+      "title": "肉の上を粘菌は通った",
+      "tags": [
+        "client work",
+        "2026"
+      ],
+      "excerpt": "肉の上を粘菌は通った tag [client work] [2026]  ![](assets/scrapbox-a5b8326fcc2d7d3e274505efe0a13ec1.webp) ![](assets/scrapbox-a3fc2a02b69fb099d2d83436f936d811.webp) - Des",
+      "updatedAt": 1777728807000,
+      "markdownPath": "posts/肉の上を粘菌は通った--479c9ff5720d49a7f282360b88a485f9.md",
+      "assets": [
+        "assets/0449800fb973c4664aea44bdbd1848c694cf32b1c64b9ec0641ed0819684de7b.webp",
+        "assets/2bcc86f8240f7b02a0a79e5a476bec7fcec360852b6542ae1e515572a4e14333.webp"
+      ],
+      "contentHash": "92bc5086d7ed993b5116e623574f87286cefec19d2aaaceb78567b2215640091",
+      "revision": "f61cc8b1-5e49-481e-abfa-a14220eb4451"
+    },
+    {
+      "id": "0dada83e138756c0c59876b59a0b2010",
+      "title": "VJ works",
+      "tags": [
+        "client work",
+        "2026",
+        "2020"
+      ],
+      "excerpt": "VJ works tag [client work] [2026]-[2020]  ![](assets/scrapbox-6baf949768b571eb24378e25e507fe27.webp)  2026 - 2026.3 [https://nxpclab.info/vol.77/ NxPC.Live vol.",
+      "updatedAt": 1775695729000,
+      "markdownPath": "posts/VJ works--0dada83e138756c0c59876b59a0b2010.md",
+      "assets": [
+        "assets/3ab47dba258f5b1056292517fec1ddacb320bdc79a6eb2b933af84dab84a2864.webp"
+      ],
+      "contentHash": "dd8c208f1bcb94532d060ee228b3a184afd0de83acbe851aff8f2045e823a18a",
+      "revision": "64c33da6-a873-4ebd-b116-d93f430cac5f"
+    },
+    {
+      "id": "fee50115619dc575bfb2bec552266f77",
+      "title": "pmsetを使ってMacで自動起動/シャットダウンを行う",
+      "tags": [
+        "technique"
+      ],
+      "excerpt": "pmsetを使ってMacで自動起動/シャットダウンを行う tag [technique]  Ventura以降はシステム環境設定から自動起動/シャットダウンをすることができなくなったのを展示前日に気づいたのでコマンドラインツールの[https://support.apple.com/ja-jp/guide/mac-he",
+      "updatedAt": 1771521118000,
+      "markdownPath": "posts/pmsetを使ってMacで自動起動 シャットダウンを行う--fee50115619dc575bfb2bec552266f77.md",
+      "assets": [],
+      "contentHash": "67363e1cb110d15a5acacb4e8d0042434a9ad040b4bf46d2491a20a931fe5326",
+      "revision": "0d502c7a-9a41-4866-8ace-f1c7509e49f3"
+    },
+    {
+      "id": "3c0815916cd41e080986ba5b441b31fb",
+      "title": "brightAuthorを使わずにScriptからBrightSignの同期再生を行う",
+      "tags": [
+        "technique"
+      ],
+      "excerpt": "brightAuthorを使わずにScriptからBrightSignの同期再生を行う tag [technique]  [肉の上を粘菌は通った](%E8%82%89%E3%81%AE%E4%B8%8A%E3%82%92%E7%B2%98%E8%8F%8C%E3%81%AF%E9%80%9A%E3%81%A3%E3%8",
+      "updatedAt": 1771106077000,
+      "markdownPath": "posts/brightAuthorを使わずにScriptからBrightSignの同期再生を行う--3c0815916cd41e080986ba5b441b31fb.md",
+      "assets": [],
+      "contentHash": "32163314b839b2d7fdd5a69b10b6b330528c7e4e15339905513e4d2b635fd295",
+      "revision": "f95ca5e9-0586-47f3-897e-cf9c6cc940bc"
+    },
+    {
+      "id": "3265f06b4e087c27af7c109bbe20a90d",
+      "title": "TeXのコンパイルが通らなくなったときの対処法",
+      "tags": [
+        "technique"
+      ],
+      "excerpt": "TeXのコンパイルが通らなくなったときの対処法 tag [technique]  biberのキャッシュが突然壊れてtexのコンパイルが通らないことが多い。キャッシュディレクトリを削除することで対応可能。 biber --cacheをターミナルで叩いてキャッシュディレクトリのpathを特定して、それを削除する。  zs",
+      "updatedAt": 1770836376000,
+      "markdownPath": "posts/TeXのコンパイルが通らなくなったときの対処法--3265f06b4e087c27af7c109bbe20a90d.md",
+      "assets": [],
+      "contentHash": "79abe5b4f11df4c6b2b4b0ad917ccc7a0b43fdc52f7152ecf2e5a1627ad37522",
+      "revision": "f097e9d3-c467-4196-9554-012e1bddd04e"
+    },
+    {
+      "id": "87c3bd0c141baa2c365d99ff58696030",
+      "title": "DCCによる鉄道模型の制御 w/ Arduino",
+      "tags": [
+        "technique"
+      ],
+      "excerpt": "DCCによる鉄道模型の制御 w/ Arduino tag [technique]  DCCとは DCCは、デジタルコマンドコントロールのことを指す。 - 鉄道模型をデジタル信号で遠隔制御するための方式。  一般的に、鉄道模型はDCで制御するが、DCCによる制御を行うことで同一線路上に配置された複数台の鉄道模型を個別に制",
+      "updatedAt": 1767854371000,
+      "markdownPath": "posts/DCCによる鉄道模型の制御 w Arduino--87c3bd0c141baa2c365d99ff58696030.md",
+      "assets": [],
+      "contentHash": "42dae5fb53e410cfbb9543c5dcf1fafe6ede0ed82651eef38a18327909a51480",
+      "revision": "6aded84c-a0d9-4e98-8b19-5f129f92a809"
+    },
+    {
+      "id": "73987d76788c08fa0b1af1a1526dc22b",
+      "title": "プラレールの改造",
+      "tags": [
+        "technique"
+      ],
+      "excerpt": "プラレールの改造 tag [technique]  プラレールの改造したもので、面白そうな動画をいくつか貼っておく。 - モーター改造   - [https://www.youtube.com/watch?v=3U-e4JI-fP8] - サウンドプラレール   - [https://www.youtube.com/w",
+      "updatedAt": 1767850418000,
+      "markdownPath": "posts/プラレールの改造--73987d76788c08fa0b1af1a1526dc22b.md",
+      "assets": [],
+      "contentHash": "8e051b88865b7529840dd64f0669bbf7f49272f713b4b01b380ffe5d0d539892",
+      "revision": "478c8c9f-9b61-43a0-a28f-2fe156b9922d"
+    },
+    {
+      "id": "acac1a0779820e588ead4a2ee552befa",
+      "title": "Actuated Slider",
+      "tags": [
+        "technique"
+      ],
+      "excerpt": "Actuated Slider tag [technique]  midiから動かすことができるflying fader - [https://youtu.be/aYd4uSoZ6rc] - [https://www.adafruit.com/product/5466] - Morphing IdentityをSIGG",
+      "updatedAt": 1767850386000,
+      "markdownPath": "posts/Actuated Slider--acac1a0779820e588ead4a2ee552befa.md",
+      "assets": [
+        "assets/03b1e5011952d20b7149ba187df288666347745a63d0ce8d1b44901d99cfa49a.webp",
+        "assets/8264efc7762d1e64fcd32232235d2972c1e796d8b4dad155a3dc5b35a3f00d13.webp",
+        "assets/9673490682bf4eb79fdece65d82ef25b08cef362a254d39cf9a1fba8bcb206df.webp"
+      ],
+      "contentHash": "a1958b7233b5bde82022d205d9623fc46deb7bd4c427a5118ff5eeb3729265e2",
+      "revision": "9fac3b07-2880-46f1-a34a-e46d68be1fa5"
+    },
+    {
+      "id": "6927939fb2b14d6dd7863fef75bb550d",
+      "title": "美術系大学関連の職の探し方",
+      "tags": [
+        "よもやま話"
+      ],
+      "excerpt": "美術系大学関連の職の探し方 tag [よもやま話]  助手/教職員の公募情報 - JREC-IN Potalの求人公募情報詳細検索を使う。   - [https://jrecin.jst.go.jp/seek/SeekJorSearch]   - 分野以下の欄にチェックを入れるとと良い。     - 美学     - ",
+      "updatedAt": 1767846021000,
+      "markdownPath": "posts/美術系大学関連の職の探し方--6927939fb2b14d6dd7863fef75bb550d.md",
+      "assets": [],
+      "contentHash": "0e41d006de4e194c97526ac315708ebc2e4ab5be444bf69c66baef5b1dfa1818",
+      "revision": "fd57310c-39c0-47ae-979f-da0c6e212e56"
+    },
+    {
+      "id": "3b585ea06761e3f93f9bdfdfe1c5c244",
+      "title": "Sonic Aquarium",
+      "tags": [
+        "art work",
+        "2021",
+        "2020"
+      ],
+      "excerpt": "Sonic Aquarium tag [art work] [2021]-[2020]  Sonic Aquarium -Resonanced- ![](assets/scrapbox-5e71ebf3968a3a45ff5f72801d7a711e.webp)  ![](assets/scrapbox-87e418c",
+      "updatedAt": 1767816007000,
+      "markdownPath": "posts/Sonic Aquarium--3b585ea06761e3f93f9bdfdfe1c5c244.md",
+      "assets": [
+        "assets/09888aa59bdfe339f658ba2b2850d742b72e33efeed6421be527da2507a2ec4e.webp",
+        "assets/77cc784468b744ad0f3bd6f2ebc9d5986d8b64365ef7dc1a1310deef559119a6.webp",
+        "assets/ae53c5f7c7580cd4b995d5a4ca991131ef09241440fc1c99878be791295240bf.webp"
+      ],
+      "contentHash": "f71bb40b1d655c1c13858858e4c4e06a51e725a470ae4a34a358a60be9b4c5d2",
+      "revision": "60da081f-d544-457f-9ef4-867f03aa3519"
+    },
+    {
+      "id": "32150ce642a57117dbf05392d515f4d3",
+      "title": "IAMAS OPEN HOUSE 2025 WIP",
+      "tags": [
+        "art work",
+        "2025"
+      ],
+      "excerpt": "IAMAS OPEN HOUSE 2025 WIP tag [art work] [2025]  ![](assets/scrapbox-25ed3807a7d1240758002f570c014d56.webp) ![](assets/scrapbox-83ed0b881a2e2779c73da465ab88572a",
+      "updatedAt": 1755057605000,
+      "markdownPath": "posts/IAMAS OPEN HOUSE 2025 WIP--32150ce642a57117dbf05392d515f4d3.md",
+      "assets": [
+        "assets/687cc851eb9020ae02b8566cad5800e2261d22af1de4eb735ce814daa62d61e1.webp",
+        "assets/ba930a3124f1bc1144a6cd7b3a005595f47741064af1c59ea605e5ed6927d5e5.webp"
+      ],
+      "contentHash": "7f6ff2c3c6d1d6d3fba7188527c117838045907bab6699e49c87ecbe95a6a2fe",
+      "revision": "f2ccdea7-001b-43ce-bbbd-2ffe0132d04d"
     }
   ],
   "states": {
@@ -213,6 +483,78 @@
     },
     "3b8e60f7c9f84ad88763037d3e1cd845": {
       "revision": "077d598c-981f-443b-b486-fe46e8e5a1cc",
+      "visibility": "public"
+    },
+    "db6e15c554eae32d4623617d0d042706": {
+      "revision": "b2c075c5-8242-4d81-9b40-1e7e221789e3",
+      "visibility": "public"
+    },
+    "36616fa73c0f95ef0ffbf71d376e2ae1": {
+      "revision": "1706d73f-1d27-46a0-96f4-d4542de4c5c0",
+      "visibility": "public"
+    },
+    "38df613de2cf6793f8d76c7b5ee75a68": {
+      "revision": "0818f7e4-9c41-44d5-8c75-158d4b3a37a2",
+      "visibility": "public"
+    },
+    "6254e06e89918fe5fdae61282fe5229a": {
+      "revision": "0c0ac30d-d7ed-4d92-b390-ea3c7c1c16d6",
+      "visibility": "public"
+    },
+    "2ee90657864a6633ea76490b4c9e6a2d": {
+      "revision": "3826f502-2dbb-4a1a-b2c9-ee8e6f0d979a",
+      "visibility": "public"
+    },
+    "aaa296ca608ce27cfe910b04e00a76fb": {
+      "revision": "9b1c26e3-ba76-4270-9cf2-7222b22d1dda",
+      "visibility": "public"
+    },
+    "479c9ff5720d49a7f282360b88a485f9": {
+      "revision": "f61cc8b1-5e49-481e-abfa-a14220eb4451",
+      "visibility": "public"
+    },
+    "0dada83e138756c0c59876b59a0b2010": {
+      "revision": "64c33da6-a873-4ebd-b116-d93f430cac5f",
+      "visibility": "public"
+    },
+    "fee50115619dc575bfb2bec552266f77": {
+      "revision": "0d502c7a-9a41-4866-8ace-f1c7509e49f3",
+      "visibility": "public"
+    },
+    "3c0815916cd41e080986ba5b441b31fb": {
+      "revision": "f95ca5e9-0586-47f3-897e-cf9c6cc940bc",
+      "visibility": "public"
+    },
+    "3265f06b4e087c27af7c109bbe20a90d": {
+      "revision": "f097e9d3-c467-4196-9554-012e1bddd04e",
+      "visibility": "public"
+    },
+    "4e2d49b50e830a09569b457ee725b48a": {
+      "revision": "23712569-4f66-486d-a24e-5334d924dfb5",
+      "visibility": "public"
+    },
+    "87c3bd0c141baa2c365d99ff58696030": {
+      "revision": "6aded84c-a0d9-4e98-8b19-5f129f92a809",
+      "visibility": "public"
+    },
+    "73987d76788c08fa0b1af1a1526dc22b": {
+      "revision": "478c8c9f-9b61-43a0-a28f-2fe156b9922d",
+      "visibility": "public"
+    },
+    "acac1a0779820e588ead4a2ee552befa": {
+      "revision": "9fac3b07-2880-46f1-a34a-e46d68be1fa5",
+      "visibility": "public"
+    },
+    "6927939fb2b14d6dd7863fef75bb550d": {
+      "revision": "fd57310c-39c0-47ae-979f-da0c6e212e56",
+      "visibility": "public"
+    },
+    "3b585ea06761e3f93f9bdfdfe1c5c244": {
+      "revision": "60da081f-d544-457f-9ef4-867f03aa3519",
+      "visibility": "public"
+    },
+    "32150ce642a57117dbf05392d515f4d3": {
+      "revision": "f2ccdea7-001b-43ce-bbbd-2ffe0132d04d",
       "visibility": "public"
     }
   }
