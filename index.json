@@ -2,6 +2,24 @@
   "version": 1,
   "articles": [
     {
+      "id": "bd046cd12db17776ca22f812c2a6cd54",
+      "title": "Afflatus Spectrum",
+      "tags": [
+        "art work",
+        "2022",
+        "AI art",
+        "Audio/Visual"
+      ],
+      "excerpt": "Afflatus Spectrum tag [art work] [2022] [AI art] [Audio/Visual] ![](assets/scrapbox-1c82a7561620cb280fc21e9b613797dd.webp) [https://youtu.be/6_V1suMsUAY]  「Affl",
+      "updatedAt": 1798755837552,
+      "markdownPath": "posts/Afflatus Spectrum--bd046cd12db17776ca22f812c2a6cd54.md",
+      "assets": [
+        "assets/2224c08ca675400cc6fc258ad0c77b269e10972f39bd8c7bb21d6c1281750d32.webp"
+      ],
+      "contentHash": "f0842633dcd91be1f0654734bc6cbb678174aab0b678281740164b3100fd4d04",
+      "revision": "8e2b4774-3399-403b-8261-3fa75c9fc293"
+    },
+    {
       "id": "aaa296ca608ce27cfe910b04e00a76fb",
       "title": "Points. 501-0406",
       "tags": [
@@ -189,24 +207,6 @@
       ],
       "contentHash": "7fdfd6e76f2675de62c9b0e6082dec15572ccf91aead1a98ad2a9fa7a052458b",
       "revision": "e98b25c0-7ea7-4589-afd5-f6b6a8e9b396"
-    },
-    {
-      "id": "bd046cd12db17776ca22f812c2a6cd54",
-      "title": "Afflatus Spectrum",
-      "tags": [
-        "art work",
-        "2022",
-        "AI art",
-        "Audio/Visual"
-      ],
-      "excerpt": "Afflatus Spectrum tag [art work] [2022] [AI art] [Audio/Visual] ![](assets/scrapbox-1c82a7561620cb280fc21e9b613797dd.webp) [https://youtu.be/6_V1suMsUAY] Captio",
-      "updatedAt": 1798753536557,
-      "markdownPath": "posts/Afflatus Spectrum--bd046cd12db17776ca22f812c2a6cd54.md",
-      "assets": [
-        "assets/2224c08ca675400cc6fc258ad0c77b269e10972f39bd8c7bb21d6c1281750d32.webp"
-      ],
-      "contentHash": "fc09aab66d2a2e6fb0df70bd5aa1f0cd51c700369dece713fff7a97d2dd4aa51",
-      "revision": "8e2b4774-3399-403b-8261-3fa75c9fc293"
     },
     {
       "id": "36616fa73c0f95ef0ffbf71d376e2ae1",
