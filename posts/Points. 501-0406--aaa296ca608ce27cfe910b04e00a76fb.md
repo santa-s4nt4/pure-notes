@@ -17,4 +17,5 @@
 - Santa Naruse
 
 ## Exhibition/Events
+- やわらかなスーパー・ハイウェイ
 - [HOMEWORKS 2025 10th Anniversary](https://instabu.net/)
