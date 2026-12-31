@@ -2,6 +2,24 @@
   "version": 1,
   "articles": [
     {
+      "id": "0dada83e138756c0c59876b59a0b2010",
+      "title": "VJ works",
+      "tags": [
+        "client work",
+        "2026",
+        "2020",
+        "Audio/Visual"
+      ],
+      "excerpt": "VJ works tag [client work] [2026]-[2020] [Audio/Visual]  ![](assets/scrapbox-6baf949768b571eb24378e25e507fe27.webp)  2026 - 2026.3 [https://nxpclab.info/vol.77/",
+      "updatedAt": 1798753571853,
+      "markdownPath": "posts/VJ works--0dada83e138756c0c59876b59a0b2010.md",
+      "assets": [
+        "assets/3ab47dba258f5b1056292517fec1ddacb320bdc79a6eb2b933af84dab84a2864.webp"
+      ],
+      "contentHash": "9b36a776cf8ecf56d259047287b52daacbfc0aa47837efe79d5d6abf25600a37",
+      "revision": "64c33da6-a873-4ebd-b116-d93f430cac5f"
+    },
+    {
       "id": "bba2a57f3f815ecef72be73624373f3e",
       "title": "AAAMYYY \"OPTION C\"",
       "tags": [
@@ -278,23 +296,6 @@
       "assets": [],
       "contentHash": "4d28bc58586b47271b15fb2fa131ae2e02fd9b4ba5080b244146a57e94997fc1",
       "revision": "0818f7e4-9c41-44d5-8c75-158d4b3a37a2"
-    },
-    {
-      "id": "0dada83e138756c0c59876b59a0b2010",
-      "title": "VJ works",
-      "tags": [
-        "client work",
-        "2026",
-        "2020"
-      ],
-      "excerpt": "VJ works tag [client work] [2026]-[2020]  ![](assets/scrapbox-6baf949768b571eb24378e25e507fe27.webp)  2026 - 2026.3 [https://nxpclab.info/vol.77/ NxPC.Live vol.",
-      "updatedAt": 1775695729000,
-      "markdownPath": "posts/VJ works--0dada83e138756c0c59876b59a0b2010.md",
-      "assets": [
-        "assets/3ab47dba258f5b1056292517fec1ddacb320bdc79a6eb2b933af84dab84a2864.webp"
-      ],
-      "contentHash": "dd8c208f1bcb94532d060ee228b3a184afd0de83acbe851aff8f2045e823a18a",
-      "revision": "64c33da6-a873-4ebd-b116-d93f430cac5f"
     },
     {
       "id": "fee50115619dc575bfb2bec552266f77",
