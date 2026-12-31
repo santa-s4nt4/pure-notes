@@ -2,6 +2,24 @@
   "version": 1,
   "articles": [
     {
+      "id": "bba2a57f3f815ecef72be73624373f3e",
+      "title": "AAAMYYY \"OPTION C\"",
+      "tags": [
+        "client work",
+        "2024",
+        "Audio/Visual",
+        "performance"
+      ],
+      "excerpt": "AAAMYYY \"OPTION C\" tag [client work] [2024] [Audio/Visual] [performance] ![](assets/scrapbox-369c775b07c8254fe35100438ba9bd27.webp) [https://www.youtube.com/wat",
+      "updatedAt": 1798756370746,
+      "markdownPath": "posts/AAAMYYY OPTION C--bba2a57f3f815ecef72be73624373f3e.md",
+      "assets": [
+        "assets/abf25c7129d9dd4bf12370829e7008db101467e8f11e75ba672bdf6a19e1dd52.webp"
+      ],
+      "contentHash": "8453879ac00866f7967caf47a192e1a7f5fd0cf1057c5525629eff5fabeb3b4e",
+      "revision": "e98b25c0-7ea7-4589-afd5-f6b6a8e9b396"
+    },
+    {
       "id": "7807335e3b1530975c8b3ccbfd47ae76",
       "title": "Morphing Identity",
       "tags": [
@@ -56,24 +74,6 @@
       ],
       "contentHash": "0de93e5d2f2bbc8abeef3685935351fa30f2a998f56f40a3d75acb0a02f7a075",
       "revision": "96a1cf6d-cf63-4add-9739-818950582306"
-    },
-    {
-      "id": "bba2a57f3f815ecef72be73624373f3e",
-      "title": "AAAMYYY \"OPTION C\"",
-      "tags": [
-        "client work",
-        "2024",
-        "Audio/Visual",
-        "performance"
-      ],
-      "excerpt": "AAAMYYY \"OPTION C\" tag [client work] [2024] [Audio/Visual] [performance] ![](assets/scrapbox-369c775b07c8254fe35100438ba9bd27.webp) [https://www.youtube.com/wat",
-      "updatedAt": 1798755956868,
-      "markdownPath": "posts/AAAMYYY OPTION C--bba2a57f3f815ecef72be73624373f3e.md",
-      "assets": [
-        "assets/abf25c7129d9dd4bf12370829e7008db101467e8f11e75ba672bdf6a19e1dd52.webp"
-      ],
-      "contentHash": "2cb600954b4a06b771210f469c2fe8ebf5794ab84170195c4dea169103248dd4",
-      "revision": "e98b25c0-7ea7-4589-afd5-f6b6a8e9b396"
     },
     {
       "id": "3ce3c9b6f9285c14ca928a2af4a92665",
