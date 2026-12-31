@@ -2,6 +2,24 @@
   "version": 1,
   "articles": [
     {
+      "id": "4e2d49b50e830a09569b457ee725b48a",
+      "title": "ANDROID OPERA TOKYO",
+      "tags": [
+        "client work",
+        "2024",
+        "AI art",
+        "sound art"
+      ],
+      "excerpt": "ANDROID OPERA TOKYO tag [client work] [2024] [AI art] [sound art]  ![](assets/scrapbox-87551c13c6b7826670cce7317835feed.webp) - Photo by Kenshu Shintsubo（写真：新津保",
+      "updatedAt": 1798753443822,
+      "markdownPath": "posts/ANDROID OPERA TOKYO--4e2d49b50e830a09569b457ee725b48a.md",
+      "assets": [
+        "assets/148eadc3fcdeb042af6b92d6649473b8e7c7c907497475120c27bb035f88caaa.webp"
+      ],
+      "contentHash": "5cb72525e940b0ad3a0735949fbb09cb1b31d9aaaf261154d7f5dad936b1eb38",
+      "revision": "23712569-4f66-486d-a24e-5334d924dfb5"
+    },
+    {
       "id": "479c9ff5720d49a7f282360b88a485f9",
       "title": "肉の上を粘菌は通った",
       "tags": [
@@ -256,22 +274,6 @@
       "assets": [],
       "contentHash": "4f2c34edcf1eaee2f3702c84a511ee86ce3e3636744588c4f3b0427780486593",
       "revision": "9b1c26e3-ba76-4270-9cf2-7222b22d1dda"
-    },
-    {
-      "id": "4e2d49b50e830a09569b457ee725b48a",
-      "title": "ANDROID OPERA TOKYO",
-      "tags": [
-        "client work",
-        "2024"
-      ],
-      "excerpt": "ANDROID OPERA TOKYO tag [client work] [2024]  ![](assets/scrapbox-87551c13c6b7826670cce7317835feed.webp) - Photo by Kenshu Shintsubo（写真：新津保建秀）©︎ATAK  Overview 6",
-      "updatedAt": 1795614089008,
-      "markdownPath": "posts/ANDROID OPERA TOKYO--4e2d49b50e830a09569b457ee725b48a.md",
-      "assets": [
-        "assets/148eadc3fcdeb042af6b92d6649473b8e7c7c907497475120c27bb035f88caaa.webp"
-      ],
-      "contentHash": "7311d99535cfa8799ec464f68d147d2029caf7130b061ed488bd1d54c7c0cd84",
-      "revision": "23712569-4f66-486d-a24e-5334d924dfb5"
     },
     {
       "id": "0dada83e138756c0c59876b59a0b2010",
