@@ -2,6 +2,23 @@
   "version": 1,
   "articles": [
     {
+      "id": "5899eaa38a272fd71a338a1075352ce1",
+      "title": "electric catfish",
+      "tags": [
+        "2026",
+        "2023",
+        "art work"
+      ],
+      "excerpt": "electric catfish  [2026]-[2023], [art work] ![](assets/scrapbox-5f29606c69dda20a971c2449c30efe97.webp) Santa Naruse と[https://braveeeeen.vercel.app/about braven",
+      "updatedAt": 1798741833073,
+      "markdownPath": "posts/electric catfish--5899eaa38a272fd71a338a1075352ce1.md",
+      "assets": [
+        "assets/61c20d209635a342a7df2192d9fa04b5218a0f5979ad565224d70cba30588ff5.webp"
+      ],
+      "contentHash": "377754fa6abd56ce21b7d1853380d960906357abc387300b53af33363b6e9dae",
+      "revision": "76f0c98a-ce58-4156-9bf4-c50085169e41"
+    },
+    {
       "id": "7807335e3b1530975c8b3ccbfd47ae76",
       "title": "Morphing Identity",
       "tags": [
@@ -117,19 +134,6 @@
       ],
       "contentHash": "91ef7033da6277c51635f4df49f3e734299f0e00c68d6bcc44fc76d614c8d02c",
       "revision": "e98b25c0-7ea7-4589-afd5-f6b6a8e9b396"
-    },
-    {
-      "id": "5899eaa38a272fd71a338a1075352ce1",
-      "title": "electric catfish",
-      "tags": [],
-      "excerpt": "electric catfish  2025-2023, [art work](art%20work--c65f149b664a2d0cef9d8059ce89155c.md) ![](assets/scrapbox-5f29606c69dda20a971c2449c30efe97.webp) Santa Naruse",
-      "updatedAt": 1795768238975,
-      "markdownPath": "posts/electric catfish--5899eaa38a272fd71a338a1075352ce1.md",
-      "assets": [
-        "assets/61c20d209635a342a7df2192d9fa04b5218a0f5979ad565224d70cba30588ff5.webp"
-      ],
-      "contentHash": "b5dcc465bcd44af7784b6a85358cdf1ba3b54321228cef06b6e6a70a765a4dc6",
-      "revision": "76f0c98a-ce58-4156-9bf4-c50085169e41"
     },
     {
       "id": "3b639e90460941e8982d6976149fd9bb",
