@@ -1,7 +1,8 @@
 # Interactive Afflatus
 ## tag
 [art work]
-[2023]-[2022], [art work]
+[2023]-[2022]
+[interactive art]
 ![](../assets/0845fddde64a271581602aa9ba80673326271a987606f0237aaea9e6c678dbb3.webp)
 ![](../assets/38a54396397c84ca95458ba56e6da8ff86035176c007d4b1d0bb01281585acb0.webp)
 [https://youtu.be/_d14j_Fryfg](https://youtu.be/_d14j_Fryfg)
