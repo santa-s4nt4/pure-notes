@@ -2,6 +2,20 @@
   "version": 1,
   "articles": [
     {
+      "id": "3b639e90460941e8982d6976149fd9bb",
+      "title": "アモーダル補完を使ったデザインツール あ！もーだる",
+      "tags": [
+        "diy",
+        "2026"
+      ],
+      "excerpt": "アモーダル補完を使ったデザインツール あ！もーだる tag [diy] [2026]  2026/6/11 アモーダル補完を使ったデザインツールを作った。 - [https://santa-s4nt4.github.io/a-modal/ あ！もーだる] - [https://github.com/santa-s4nt",
+      "updatedAt": 1798753599956,
+      "markdownPath": "posts/アモーダル補完を使ったデザインツール あ！もーだる--3b639e90460941e8982d6976149fd9bb.md",
+      "assets": [],
+      "contentHash": "891cb65c786d47f3e5306dad0fb658528a2e483e4b1d56f8d409c34fc70628a3",
+      "revision": "057b689f-5789-4c2f-aa24-943c59fe09ad"
+    },
+    {
       "id": "0dada83e138756c0c59876b59a0b2010",
       "title": "VJ works",
       "tags": [
@@ -177,19 +191,6 @@
       ],
       "contentHash": "beb39af4a042ef825275ba35fc84a0b2d576177939e119158ccb8eb23e3a7ece",
       "revision": "2b8edec6-99ef-420a-a5f9-50f98de38b6b"
-    },
-    {
-      "id": "3b639e90460941e8982d6976149fd9bb",
-      "title": "アモーダル補完を使ったデザインツール あ！もーだる",
-      "tags": [
-        "technique"
-      ],
-      "excerpt": "アモーダル補完を使ったデザインツール あ！もーだる tag [technique]  2026/6/11 アモーダル補完を使ったデザインツールを作った。 - [https://santa-s4nt4.github.io/a-modal/ あ！もーだる] - [https://github.com/santa-s4nt4",
-      "updatedAt": 1798742215532,
-      "markdownPath": "posts/アモーダル補完を使ったデザインツール あ！もーだる--3b639e90460941e8982d6976149fd9bb.md",
-      "assets": [],
-      "contentHash": "a7bd2e10a0f05a83d9cd93a2857743e25fb5d87cc308983a5cbfe2760c88c10c",
-      "revision": "057b689f-5789-4c2f-aa24-943c59fe09ad"
     },
     {
       "id": "1d254cd59a376683879a27ebb4bd4bcf",
