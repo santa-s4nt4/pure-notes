@@ -386,25 +386,6 @@
       "revision": "fd57310c-39c0-47ae-979f-da0c6e212e56"
     },
     {
-      "id": "3b585ea06761e3f93f9bdfdfe1c5c244",
-      "title": "Sonic Aquarium",
-      "tags": [
-        "art work",
-        "2021",
-        "2020"
-      ],
-      "excerpt": "Sonic Aquarium tag [art work] [2021]-[2020]  Sonic Aquarium -Resonanced- ![](assets/scrapbox-5e71ebf3968a3a45ff5f72801d7a711e.webp)  ![](assets/scrapbox-87e418c",
-      "updatedAt": 1767816007000,
-      "markdownPath": "posts/Sonic Aquarium--3b585ea06761e3f93f9bdfdfe1c5c244.md",
-      "assets": [
-        "assets/09888aa59bdfe339f658ba2b2850d742b72e33efeed6421be527da2507a2ec4e.webp",
-        "assets/77cc784468b744ad0f3bd6f2ebc9d5986d8b64365ef7dc1a1310deef559119a6.webp",
-        "assets/ae53c5f7c7580cd4b995d5a4ca991131ef09241440fc1c99878be791295240bf.webp"
-      ],
-      "contentHash": "f71bb40b1d655c1c13858858e4c4e06a51e725a470ae4a34a358a60be9b4c5d2",
-      "revision": "60da081f-d544-457f-9ef4-867f03aa3519"
-    },
-    {
       "id": "32150ce642a57117dbf05392d515f4d3",
       "title": "IAMAS OPEN HOUSE 2025 WIP",
       "tags": [
@@ -528,8 +509,8 @@
       "visibility": "public"
     },
     "3b585ea06761e3f93f9bdfdfe1c5c244": {
-      "revision": "60da081f-d544-457f-9ef4-867f03aa3519",
-      "visibility": "public"
+      "revision": "f7efb120-b7c8-4c3e-84e5-ecf2d3db00ed",
+      "visibility": "private"
     },
     "32150ce642a57117dbf05392d515f4d3": {
       "revision": "f2ccdea7-001b-43ce-bbbd-2ffe0132d04d",
