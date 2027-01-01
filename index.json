@@ -2,6 +2,23 @@
   "version": 1,
   "articles": [
     {
+      "id": "3b639e90460941e8982d6976149fd9bb",
+      "title": "アモーダル補完を使ったデザインツール あ！もーだる",
+      "tags": [
+        "diy",
+        "2026",
+        "software"
+      ],
+      "excerpt": "アモーダル補完を使ったデザインツール あ！もーだる tag [diy] [2026] [software] ![](assets/img_1798764436033_7618ebe721.webp)  2026/6/11 アモーダル補完を使ったデザインツールを作った。 - [https://santa-s4nt4.gi",
+      "updatedAt": 1798764437896,
+      "markdownPath": "posts/アモーダル補完を使ったデザインツール あ！もーだる--3b639e90460941e8982d6976149fd9bb.md",
+      "assets": [
+        "assets/7618ebe72116f3e72e1089bd4f4a00211bdde1ee93472034a4581eff74278b4d.webp"
+      ],
+      "contentHash": "80c9703a492e1945a9d2f792e6f033859bda68775e210cab0dbe9da9585c3888",
+      "revision": "057b689f-5789-4c2f-aa24-943c59fe09ad"
+    },
+    {
       "id": "aaa296ca608ce27cfe910b04e00a76fb",
       "title": "Points. 501-0406",
       "tags": [
@@ -265,21 +282,6 @@
       "assets": [],
       "contentHash": "8cb6c19c4339d032d2656d4463d8a56301f296be024b0b26d46e87127ab28d55",
       "revision": "0d502c7a-9a41-4866-8ace-f1c7509e49f3"
-    },
-    {
-      "id": "3b639e90460941e8982d6976149fd9bb",
-      "title": "アモーダル補完を使ったデザインツール あ！もーだる",
-      "tags": [
-        "diy",
-        "2026",
-        "software"
-      ],
-      "excerpt": "アモーダル補完を使ったデザインツール あ！もーだる tag [diy] [2026] [software]  2026/6/11 アモーダル補完を使ったデザインツールを作った。 - [https://santa-s4nt4.github.io/a-modal/ あ！もーだる] - [https://github.com",
-      "updatedAt": 1798753716020,
-      "markdownPath": "posts/アモーダル補完を使ったデザインツール あ！もーだる--3b639e90460941e8982d6976149fd9bb.md",
-      "assets": [],
-      "contentHash": "d81016adc86e3d70ab5925b6628eeeab7c3b74376d95af5ade61d98dcef9225c",
-      "revision": "057b689f-5789-4c2f-aa24-943c59fe09ad"
     },
     {
       "id": "4e2d49b50e830a09569b457ee725b48a",
