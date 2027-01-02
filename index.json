@@ -2,6 +2,26 @@
   "version": 1,
   "articles": [
     {
+      "id": "479c9ff5720d49a7f282360b88a485f9",
+      "title": "肉の上を粘菌は通った",
+      "tags": [
+        "client work",
+        "2026",
+        "AI art",
+        "sound art",
+        "engineering"
+      ],
+      "excerpt": "肉の上を粘菌は通った tag [client work] [2026] [AI art] [sound art] [engineering]  ![](assets/scrapbox-a5b8326fcc2d7d3e274505efe0a13ec1.webp) [https://www.youtube.com/watc",
+      "updatedAt": 1798866686461,
+      "markdownPath": "posts/肉の上を粘菌は通った--479c9ff5720d49a7f282360b88a485f9.md",
+      "assets": [
+        "assets/0449800fb973c4664aea44bdbd1848c694cf32b1c64b9ec0641ed0819684de7b.webp",
+        "assets/2bcc86f8240f7b02a0a79e5a476bec7fcec360852b6542ae1e515572a4e14333.webp"
+      ],
+      "contentHash": "ce33784d41c0400fb1b9d19d7d18f9ed53cdd484b86716f31a37c695a513d317",
+      "revision": "f61cc8b1-5e49-481e-abfa-a14220eb4451"
+    },
+    {
       "id": "3dc882521ad247f59caf5adb90372cd9",
       "title": "About",
       "tags": [],
@@ -69,26 +89,6 @@
       ],
       "contentHash": "31689e584a853728be2fc77e75d9d992ae4d2efc5d7daf0333b1e40114fc95e5",
       "revision": "76f0c98a-ce58-4156-9bf4-c50085169e41"
-    },
-    {
-      "id": "479c9ff5720d49a7f282360b88a485f9",
-      "title": "肉の上を粘菌は通った",
-      "tags": [
-        "client work",
-        "2026",
-        "AI art",
-        "sound art",
-        "engineering"
-      ],
-      "excerpt": "肉の上を粘菌は通った tag [client work] [2026] [AI art] [sound art] [engineering]  ![](assets/scrapbox-a5b8326fcc2d7d3e274505efe0a13ec1.webp) ![](assets/scrapbox-a3fc2a02b",
-      "updatedAt": 1798759126072,
-      "markdownPath": "posts/肉の上を粘菌は通った--479c9ff5720d49a7f282360b88a485f9.md",
-      "assets": [
-        "assets/0449800fb973c4664aea44bdbd1848c694cf32b1c64b9ec0641ed0819684de7b.webp",
-        "assets/2bcc86f8240f7b02a0a79e5a476bec7fcec360852b6542ae1e515572a4e14333.webp"
-      ],
-      "contentHash": "287e07e60e0224f82ac1a701a155520b2d77847138ad37d685ab28fa0d6d860e",
-      "revision": "f61cc8b1-5e49-481e-abfa-a14220eb4451"
     },
     {
       "id": "0dada83e138756c0c59876b59a0b2010",
